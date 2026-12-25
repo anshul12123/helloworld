@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineRoyal | Grand 70mm Cinema Screen Advertising</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar & Header -->
+  <div class="top-bar">
+    <div class="container top-bar-flex">
+      <div class="top-bar-info">
+        <span><i class="fa-solid fa-film"></i> <span data-lang-en="Official National Cinema Ad Partner" data-lang-hi="आधिकारिक राष्ट्रीय सिनेमा विज्ञापन पार्टनर">Official National Cinema Ad Partner</span></span>
+        <span><i class="fa-solid fa-phone-volume"></i> <span data-lang-en="Call Campaign Desk:" data-lang-hi="कॉल करें:">Call Campaign Desk:</span> <a href="tel:+919876543210" style="color:var(--gold-light); text-decoration:none; font-weight:700;">+91 98765 43210</a></span>
+      </div>
+      <div class="top-bar-controls">
+        <button class="control-pill" onclick="toggleLanguage()"><i class="fa-solid fa-language"></i> <span id="langText">हिन्दी</span></button>
+        <button class="control-pill" onclick="toggleTheme()"><i class="fa-solid fa-sun" id="themeIcon"></i> <span id="themeText">Light</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="film-strip-edge"></div>
+
+  <header class="main-nav">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <i class="fa-solid fa-compact-disc reel-icon"></i>
+        <div class="brand-title">Cine<span class="gold-gradient-text">Royal</span><small data-lang-en="70mm Cinema Media Network" data-lang-hi="70mm सिनेमा मीडिया नेटवर्क">70mm Cinema Media Network</small></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active" data-lang-en="Home" data-lang-hi="होम">Home</a></li>
+        <li><a href="about.html" data-lang-en="About Us" data-lang-hi="हमारे बारे में">About Us</a></li>
+        <li><a href="pricing.html" data-lang-en="Packages" data-lang-hi="पैकेज व मूल्य">Packages</a></li>
+        <li><a href="gallery.html" data-lang-en="Showcase" data-lang-hi="गैलरी">Showcase</a></li>
+        <li><a href="clients.html" data-lang-en="Clients" data-lang-hi="पार्टनर्स व क्लाइंट्स">Clients</a></li>
+        <li><a href="faq.html" data-lang-en="FAQ" data-lang-hi="सवाल-जवाब">FAQ</a></li>
+        <li><a href="contact.html" data-lang-en="Contact" data-lang-hi="संपर्क">Contact</a></li>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:+919876543210" class="btn-call"><i class="fa-solid fa-phone"></i><span data-lang-en="Call Now" data-lang-hi="कॉल करें">Call Now</span></a>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-bleed 70mm Hero Slider -->
+  <section class="hero-slider-section" id="home">
+    <div class="slider-container" id="heroSlider">
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1920&auto=format&fit=crop');"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=1920&auto=format&fit=crop');"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=1920&auto=format&fit=crop');"></div>
+    </div>
+    <div class="projector-beam"></div>
+    <div class="theatre-curtain-left"></div>
+    <div class="theatre-curtain-right"></div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal-elem"><i class="fa-solid fa-crown"></i> <span data-lang-en="Captive 70mm High-Impact Advertising" data-lang-hi="70mm स्क्रीन पर प्रभावशाली विज्ञापन">Captive 70mm High-Impact Advertising</span></div>
+      <h1 class="hero-title reveal-elem">
+        <span data-lang-en="Command The Royal" data-lang-hi="अपने ब्रांड को दें">Command The Royal</span><br>
+        <span class="gold-gradient-text" data-lang-en="Silver Screen" data-lang-hi="70mm सिनेमा की शान">Silver Screen</span>
+      </h1>
+      <p class="hero-subtitle reveal-elem" data-lang-en="Immerse 100% captive audiences with unskippable on-screen ads, Dolby Atmos audio, and grand multiplex foyer takeovers." data-lang-hi="भारत के 2,400+ प्रीमियम स्क्रीन्स पर बिना किसी स्किप के अपने ब्रांड को दिखाएं। डॉल्बी एटमॉस साउंड और 70mm का राजसी अनुभव।">
+        Immerse 100% captive audiences with unskippable on-screen ads, Dolby Atmos audio, and grand multiplex foyer takeovers.
+      </p>
+      <div class="hero-cta-group reveal-elem">
+        <a href="contact.html" class="btn-gold"><i class="fa-solid fa-ticket"></i> <span data-lang-en="Book Campaign Screen" data-lang-hi="सिनेमा स्क्रीन बुक करें">Book Campaign Screen</span></a>
+        <a href="pricing.html" class="btn-glass"><i class="fa-solid fa-tags"></i> <span data-lang-en="Explore Packages" data-lang-hi="पैकेज देखें">Explore Packages</span></a>
+      </div>
+    </div>
+    <div class="slider-nav">
+      <span class="slider-dot active" onclick="goToSlide(0)"></span>
+      <span class="slider-dot" onclick="goToSlide(1)"></span>
+      <span class="slider-dot" onclick="goToSlide(2)"></span>
+    </div>
+  </section>
+
+  <div class="film-strip-edge"></div>
+
+  <!-- 4-Step Booking Workflow -->
+  <section style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal-elem">
+        <span class="section-tag" data-lang-en="Execution Timeline" data-lang-hi="आसान 4-चरणीय प्रक्रिया">Execution Timeline</span>
+        <h2 class="section-title"><span data-lang-en="From Creative Brief to" data-lang-hi="कहानी से">From Creative Brief to</span> <span class="gold-gradient-text" data-lang-en="70mm Premiere" data-lang-hi="70mm प्रीमियर तक">70mm Premiere</span></h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-card hover-lift reveal-elem">
+          <div class="process-step-num">01</div>
+          <i class="fa-solid fa-map-location-dot step-icon"></i>
+          <h4 data-lang-en="Circuit & City Selection" data-lang-hi="1. स्क्रीन चयन">Circuit & City Selection</h4>
+          <p data-lang-en="Select target cities, multiplex chains, and screens tailored to your budget." data-lang-hi="अपने शहर, मनपसंद मल्टीप्लेक्स और बजट अनुसार स्क्रीन का चुनाव करें।">Select target cities, multiplex chains, and screens tailored to your budget.</p>
+        </div>
+        <div class="process-card hover-lift reveal-elem">
+          <div class="process-step-num">02</div>
+          <i class="fa-solid fa-compact-disc step-icon"></i>
+          <h4 data-lang-en="DCP Mastering & Audio" data-lang-hi="2. DCP मास्टरींग">DCP Mastering & Audio</h4>
+          <p data-lang-en="Conversion to 2K/4K DCI compliant DCP format with Dolby Atmos audio sync." data-lang-hi="आपकी वीडियो ऐड को 2K/4K DCP और सिनेमाई डॉल्बी साउंड फॉर्मेट में कन्वर्ट किया जाता है।">Conversion to 2K/4K DCI compliant DCP format with Dolby Atmos audio sync.</p>
+        </div>
+        <div class="process-card hover-lift reveal-elem">
+          <div class="process-step-num">03</div>
+          <i class="fa-solid fa-stamp step-icon"></i>
+          <h4 data-lang-en="CBFC Clearance & Ingest" data-lang-hi="3. सेंसर क्लीयरेंस">CBFC Clearance & Ingest</h4>
+          <p data-lang-en="Fast-track CBFC clearance and digital server dispatch to cinemas nationwide." data-lang-hi="सेंसर बोर्ड (CBFC) क्लीयरेंस लेकर ऐड को सर्वर पर डिजिटली अपलोड किया जाता है।">Fast-track CBFC clearance and digital server dispatch to cinemas nationwide.</p>
+        </div>
+        <div class="process-card hover-lift reveal-elem">
+          <div class="process-step-num">04</div>
+          <i class="fa-solid fa-clapperboard step-icon"></i>
+          <h4 data-lang-en="Showtime & Audit" data-lang-hi="4. शो टाइम व ऑडिट">Showtime & Audit</h4>
+          <p data-lang-en="Your brand commands the screen with certified proof-of-play screening logs." data-lang-hi="आपकी ऐड शुरू होती है! हर शो की फोटो और सिस्टम ऑडिट रिपोर्ट आपको भेजी जाती है।">Your brand commands the screen with certified proof-of-play screening logs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cinema Circuit & Clients Marquee -->
+  <section style="padding: 50px 0; background: var(--bg-main);">
+    <div class="container">
+      <div class="section-header reveal-elem" style="margin-bottom:30px;">
+        <span class="section-tag" data-lang-en="Trusted Multiplex Circuits" data-lang-hi="हमारे प्रमुख पार्टनर्स">Trusted Multiplex Circuits</span>
+        <h3 class="royal-font" style="font-size:1.8rem;"><span data-lang-en="Premier National Screen Alliances" data-lang-hi="भारत के टॉप मल्टीप्लेक्स नेटवर्क्स">Premier National Screen Alliances</span></h3>
+      </div>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-content">
+        <div class="client-logo-card"><i class="fa-solid fa-film"></i><span>PVR INOX</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-video"></i><span>CINÉPOLIS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-star"></i><span>MIRAJ CINEMAS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-ticket"></i><span>MOVIEMAX</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-crown"></i><span>WAVE CINEMAS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-gem"></i><span>TANISHQ</span></div>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <div class="client-logo-card"><i class="fa-solid fa-film"></i><span>PVR INOX</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-video"></i><span>CINÉPOLIS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-star"></i><span>MIRAJ CINEMAS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-ticket"></i><span>MOVIEMAX</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-crown"></i><span>WAVE CINEMAS</span></div>
+        <div class="client-logo-card"><i class="fa-solid fa-gem"></i><span>TANISHQ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="royal-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom:15px;">
+            <i class="fa-solid fa-compact-disc reel-icon"></i>
+            <div class="brand-title">Cine<span class="gold-gradient-text">Royal</span></div>
+          </div>
+          <p style="color:#9CA3AF; font-size:0.9rem; line-height:1.7;">India's premier cinema advertising agency delivering high-retention 70mm ad campaigns across major multiplex chains.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Agency</a></li>
+            <li><a href="pricing.html">Packages & Rates</a></li>
+            <li><a href="gallery.html">Media Showcase</a></li>
+            <li><a href="clients.html">Cinema Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Formats</h4>
+          <ul class="footer-links">
+            <li><a href="gallery.html">70mm On-Screen</a></li>
+            <li><a href="gallery.html">Multiplex Foyer LED</a></li>
+            <li><a href="gallery.html">Seat-Back Media</a></li>
+            <li><a href="gallery.html">Popcorn Tub Branding</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Concierge Desk</h4>
+          <p style="color:#9CA3AF; font-size:0.9rem; margin-bottom:10px;"><i class="fa-solid fa-phone" style="color:var(--gold-primary); margin-right:8px;"></i> +91 98765 43210</p>
+          <p style="color:#9CA3AF; font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--gold-primary); margin-right:8px;"></i> campaigns@cineroyal.in</p>
+        </div>
+      </div>
+      <div class="copyright-bar"><p>&copy; 2026 CineRoyal Media Network. All Rights Reserved.</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="floating-whatsapp" title="WhatsApp Us"><i class="fa-brands fa-whatsapp"></i></a>
+  <div class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="fa-solid fa-arrow-up"></i></div>
+
+  <script src="page.js"></script>
+</body>
+</html>
